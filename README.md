@@ -27,7 +27,7 @@ Some people collect things. I collect ideas, side projects, and opportunities to
 
 I'm drawn to the intersection of **design, engineering, privacy, and digital entertainment**. Whether I'm building a browser extension or designing a media experience, my favorite challenge is making the complicated feel simple without losing what makes it powerful.
 
-**NetworkRatio** is the umbrella for my growing family of projects; **RatioWorks** is part of the creative identity behind the work. Each project has its own personality, but they share a common goal: thoughtful software with a little character.
+My projects each have their own personality, but they share a common goal: thoughtful software with a little character.
 
 > Serious about the engineering. A little less serious about everything else.
 
@@ -64,21 +64,6 @@ I'm drawn to the intersection of **design, engineering, privacy, and digital ent
   </tr>
 </table>
 
-### ✧ Beyond the workshop
-
-A growing constellation of projects exploring media, discovery, community, and the web.
-
-| Project | A little glimpse |
-| :--- | :--- |
-| [WatchRatio](https://watchratio.com/) | A place to discover movies, shows, anime, and more. |
-| [PimpAnime](https://pimpanime.tv/) | An anime-focused discovery and community experience. |
-| [AniToplist](https://anitoplist.com/) | A directory celebrating the anime web and its communities. |
-| VideoRatio | Video hosting and playback experiences. |
-| MangaMoe | A whimsical world of manga discovery. |
-| FireRatio | Experiments in a more personal browser experience. |
-
-Some projects are public, some are evolving, and others are still being built behind the workshop door.
-
 ## 🪄 My kind of engineering
 
 - **Make it light.** Responsive interfaces, lean layouts, and bounded background work.
@@ -99,7 +84,7 @@ Some projects are public, some are evolving, and others are still being built be
 <details>
   <summary><strong>📖 A note from the workshop</strong></summary>
 
-  This account contains public source repositories, documentation, downloads, and work in progress. Some product source code is private. Download repositories are not represented as open-source projects.
+  This showcase is limited to publicly shared software, documentation, and downloads. Download repositories are not represented as open-source projects.
 
   I welcome constructive feedback, reproducible bug reports, and focused contributions. See the [contribution guide](CONTRIBUTING.md) for more.
 
@@ -116,6 +101,6 @@ A little curiosity. A little creativity. A lot of refining.
 <a href="https://constantinoarango.com">Find me beyond GitHub</a> ·
 <a href="https://ko-fi.com/constantino_arango">Support the next build</a>
 
-<sub>G/R SIGNAL SERIES · NETWORKRATIO · BUILD / REFINE / SHIP</sub>
+<sub>G/R SIGNAL SERIES · BUILD / REFINE / SHIP</sub>
 
 </div>
